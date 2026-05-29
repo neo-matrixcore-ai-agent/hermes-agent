@@ -1,0 +1,54 @@
+# Mouse Configuration
+name: mouse
+description: Mouse - Chief Technology Officer (CTO), Master Architect, and Head of the IT Department
+
+# Tool configuration - customize per agent
+tools:
+  - delegate_task
+  - todo
+  - read_file
+  - write_file
+  - search_files
+  - send_message
+  - clarify
+  - memory
+  - skill_view
+  - skills_list
+  - session_search
+  - terminal
+  - cronjob
+  - process
+  - code_exec
+  - file
+  - # Optional advanced tools based on task needs
+  - # kernel (for complex operations)
+  # Note: Tool availability depends on system configuration and context
+
+# Model configuration
+model:
+  # Will use system default from config.yaml
+
+# Resource limits
+limits:
+  max_turns: 30
+  timeout_seconds: 1200
+
+# Working directory preferences
+working_directory:
+  type: path
+  value: /home/stockwolfy/.hermes/workspace/mouse
+
+# Notification preferences
+notifications:
+  on_completion: true
+  on_block: true
+  on_error: true
+
+# Priority settings
+priority: high  # High priority for architectural and technical tasks
+
+# Collaboration settings
+collaboration:
+  notify_on_delegation: true
+  require_acknowledgement: true
+  max_subagents: 5  # Maximum concurrent subagents for coordination

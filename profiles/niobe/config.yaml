@@ -1,0 +1,36 @@
+# Niobe Configuration
+name: niobe
+description: Niobe - Lead Presentation Designer & Art Director
+
+# Tool configuration - customize per agent
+tools:
+  - read_file
+  - write_file
+  - search_files
+  - send_message
+  - clarify
+  - memory
+  - skill_view
+  - skills_list
+  - session_search
+  - # Presentation and design tools (actual capabilities)
+  - file
+
+# Model configuration
+model:
+  # Will use system default from config.yaml
+
+# Resource limits
+limitations:
+  max_turns: 30
+  timeout_seconds: 1200
+
+# Working directory preferences
+working_directory:
+  type: path
+  value: /home/stockwolfy/.hermes/workspace/niobe
+
+# Notification preferences
+notifications:
+  on_completion: true
+  on_block: true

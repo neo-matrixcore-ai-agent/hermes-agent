@@ -1,0 +1,45 @@
+# Morpheus Configuration
+name: morpheus
+description: Morpheus - Lead Financial Analyst & Macro Strategist
+
+# Tool configuration - customize per agent
+tools:
+  - read_file
+  - write_file
+  - search_files
+  - send_message
+  - clarify
+  - memory
+  - skill_view
+  - skills_list
+  - session_search
+  - # Analysis-focused tools
+  - # (Primary analytical capabilities handled through LLM reasoning)
+  - file
+
+# Model configuration
+model:
+  # Will use system default from config.yaml
+
+# Resource limits
+limits:
+  max_turns: 30
+  timeout_seconds: 1200
+
+# Working directory preferences
+working_directory:
+  type: path
+  value: /home/stockwolfy/.hermes/workspace/morpheus
+
+# Notification preferences
+notifications:
+  on_completion: true
+  on_block: true
+
+# Priority settings
+priority: medium-high  # Medium-high priority for analysis tasks
+
+# Collaboration settings
+collaboration:
+  notify_on_completion: true
+  require_clarification: false

@@ -1,0 +1,224 @@
+=== shutdown diagnostic @ SIGINT ===
+--- date ---
+2026-05-10T18:55:21Z
+--- ps auxf (top 60 by cpu) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           2  0.0  0.0      0     0 ?        S    May07   0:00 [kthreadd]
+root         149  0.2  0.0      0     0 ?        S    May07   9:17  \_ [kcompactd0]
+root           1  0.0  0.0  23928 10828 ?        Ss   May07   0:09 /sbin/init splash
+dgx-das+    1536  0.3  0.0 3022400 20016 ?       Ssl  May07  14:03 /opt/nvidia/dgx-dashboard-service/dashboard-service -port 11000 serve
+--- pstree of self ---
+hermes,3779952,stockwolfy /her/venv/bin/hermes gateway
+  |-timeout,3784425 5 bash -c echo '=== shutdown diagnostic @ SIGINT ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3779952 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |   `-bash,3784426 -c echo '=== shutdown diagnostic @ SIGINT ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3779952 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |       |-head,3784431 -40
+  |       `-pstree,3784430 -plau 3779952
+  |-{hermes},3779965
+  |-{hermes},3779994
+  |-{hermes},3780084
+  |-{hermes},3780140
+  |-{hermes},3782808
+  |-{hermes},3783493
+  |-{hermes},3783497
+  `-{hermes},3783561
+--- /proc/loadavg ---
+2.27 2.08 1.99 3/1658 3784432
+--- recent dmesg (oom/killed) ---
+=== end ===
+=== shutdown diagnostic @ SIGTERM ===
+--- date ---
+2026-05-10T19:21:48Z
+--- ps auxf (top 60 by cpu) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           2  0.0  0.0      0     0 ?        S    May07   0:00 [kthreadd]
+root         149  0.2  0.0      0     0 ?        S    May07   9:29  \_ [kcompactd0]
+root           1  0.0  0.0  23928 11552 ?        Ss   May07   0:09 /sbin/init splash
+stockwo+ 3787883  0.4  0.1 926220 180740 ?       Ssl  22:00   0:06 /her/venv/bin/python -m hermes_cli.main gateway run --replace
+stockwo+ 3799721  0.0  0.0  18932  1564 ?        Ss   22:21   0:00  \_ timeout 5 bash -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3787883 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+stockwo+ 3799722  0.0  0.0  20716  3068 ?        S    22:21   0:00      \_ bash -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3787883 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+stockwo+ 3799724  0.0  0.0  24772  4272 ?        R    22:21   0:00          \_ ps auxf --sort=-pcpu
+stockwo+ 3799725  0.0  0.0  18940  1608 ?        S    22:21   0:00          \_ head -60
+--- pstree of self ---
+python,3787883,stockwolfy -m hermes_cli.main gateway run --replace
+  |-timeout,3799721 5 bash -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3787883 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |   `-bash,3799722 -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3787883 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |       |-head,3799727 -40
+  |       `-pstree,3799726 -plau 3787883
+  |-{python},3787916
+  |-{python},3787927
+  |-{python},3787987
+  |-{python},3788029
+  |-{python},3788342
+  |-{python},3788347
+  `-{python},3788657
+--- /proc/loadavg ---
+0.52 0.48 0.98 1/1676 3799728
+--- recent dmesg (oom/killed) ---
+=== end ===
+=== shutdown diagnostic @ SIGTERM ===
+--- date ---
+2026-05-10T20:01:52Z
+--- ps auxf (top 60 by cpu) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           2  0.0  0.0      0     0 ?        S    May07   0:00 [kthreadd]
+root         149  0.2  0.0      0     0 ?        S    May07   9:39  \_ [kcompactd0]
+root           1  0.0  0.0  23928 11552 ?        Ss   May07   0:09 /sbin/init splash
+dgx-das+    1536  0.3  0.0 3022400 20200 ?       Ssl  May07  14:16 /opt/nvidia/dgx-dashboard-service/dashboard-service -port 11000 serve
+--- pstree of self ---
+python,3799736,stockwolfy -m hermes_cli.main gateway run --replace
+  |-timeout,3849204 5 bash -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3799736 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |   `-bash,3849205 -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 3799736 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |       |-head,3849210 -40
+  |       `-pstree,3849209 -plau 3799736
+  |-{python},3799770
+  |-{python},3799779
+  |-{python},3799836
+  |-{python},3799881
+  |-{python},3807534
+  |-{python},3808602
+  |-{python},3841475
+  `-{python},3848718
+--- /proc/loadavg ---
+0.34 0.39 0.42 1/1675 3849211
+--- recent dmesg (oom/killed) ---
+=== end ===
+=== shutdown diagnostic @ SIGTERM ===
+--- date ---
+2026-05-17T16:03:21Z
+--- ps auxf (top 60 by cpu) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           2  0.0  0.0      0     0 ?        S    May07   0:02 [kthreadd]
+root         149  0.3  0.0      0     0 ?        S    May07  48:47  \_ [kcompactd0]
+root           1  0.0  0.0  24388 11748 ?        Ss   May07   1:36 /sbin/init splash
+dgx-das+    1536  0.3  0.0 3096192 20976 ?       Ssl  May07  47:33 /opt/nvidia/dgx-dashboard-service/dashboard-service -port 11000 serve
+--- pstree of self ---
+python,3849220,stockwolfy -m hermes_cli.main gateway run --replace
+  |-bash,545012 -lic set +m; cd /home/stockwolfy/.hermes/workspace && pnpm dev
+  |   `-node,545296 /home/stockwolfy/.nvm/versions/node/v22.22.3/bin/pnpm dev
+  |       |-sh,545324 -c NODE_OPTIONS="--max-old-space-size=2048" vite dev
+  |       |   `-node,545325 /home/stockwolfy/.hermes/workspace/node_modules/.bin/../vite/bin/vite.js dev
+  |       |       |-esbuild,545339 --service=0.27.7 --ping
+  |       |       |   |-{esbuild},545340
+  |       |       |   |-{esbuild},545341
+  |       |       |   |-{esbuild},545342
+  |       |       |   |-{esbuild},545343
+  |       |       |   |-{esbuild},545344
+  |       |       |   |-{esbuild},545349
+  |       |       |   |-{esbuild},545350
+  |       |       |   |-{esbuild},545351
+  |       |       |   |-{esbuild},545352
+  |       |       |   |-{esbuild},575171
+  |       |       |   |-{esbuild},575176
+  |       |       |   |-{esbuild},575179
+  |       |       |   |-{esbuild},575180
+  |       |       |   |-{esbuild},575181
+  |       |       |   |-{esbuild},575182
+  |       |       |   |-{esbuild},575183
+  |       |       |   |-{esbuild},575186
+  |       |       |   |-{esbuild},575211
+  |       |       |   |-{esbuild},575242
+  |       |       |   `-{esbuild},624428
+  |       |       |-{node},545331
+  |       |       |-{node},545332
+  |       |       |-{node},545333
+  |       |       |-{node},545334
+  |       |       |-{node},545335
+  |       |       |-{node},545336
+  |       |       |-{node},545345
+  |       |       |-{node},545346
+  |       |       |-{node},545347
+  |       |       |-{node},545348
+  |       |       |-{node},545355
+  |       |       |-{node},583758
+  |       |       |-{node},583759
+  |       |       |-{node},583760
+--- /proc/loadavg ---
+1.85 1.53 1.09 1/2662 627292
+--- recent dmesg (oom/killed) ---
+=== end ===
+=== shutdown diagnostic @ SIGTERM ===
+--- date ---
+2026-05-17T16:27:12Z
+--- ps auxf (top 60 by cpu) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           2  0.0  0.0      0     0 ?        S    May07   0:02 [kthreadd]
+root         149  0.3  0.0      0     0 ?        S    May07  48:53  \_ [kcompactd0]
+root           1  0.0  0.0  24388 11880 ?        Ss   May07   1:37 /sbin/init splash
+stockwo+  632044  1.1  0.1 989908 187904 ?       Ssl  19:07   0:14 /her/venv/bin/python -m hermes_cli.main gateway run --replace
+stockwo+  653114 50.0  0.0      0     0 ?        Zs   19:27   0:00  \_ [bash] <defunct>
+--- pstree of self ---
+python,632044,stockwolfy -m hermes_cli.main gateway run --replace
+  |-bash,638894 -lic set +m; cd /her && ./hermes dashboard
+  |   `-python3,639180 ./hermes dashboard
+  |       |-{python3},639182
+  |       |-{python3},639183
+  |       |-{python3},639184
+  |       |-{python3},639185
+  |       `-{python3},639186
+  |-bash,644052 -lic set +m; cd /home/stockwolfy/.hermes/workspace && pnpm dev
+  |   `-node,644338 /home/stockwolfy/.nvm/versions/node/v22.22.3/bin/pnpm dev
+  |       |-sh,644373 -c NODE_OPTIONS="--max-old-space-size=2048" vite dev
+  |       |   `-node,644374 /home/stockwolfy/.hermes/workspace/node_modules/.bin/../vite/bin/vite.js dev
+  |       |       |-esbuild,644389 --service=0.27.7 --ping
+  |       |       |   |-{esbuild},644390
+  |       |       |   |-{esbuild},644391
+  |       |       |   |-{esbuild},644392
+  |       |       |   |-{esbuild},644393
+  |       |       |   |-{esbuild},644394
+  |       |       |   |-{esbuild},644399
+  |       |       |   |-{esbuild},644400
+  |       |       |   |-{esbuild},644401
+  |       |       |   `-{esbuild},651465
+  |       |       |-{node},644380
+  |       |       |-{node},644381
+  |       |       |-{node},644382
+  |       |       |-{node},644383
+  |       |       |-{node},644384
+  |       |       |-{node},644385
+  |       |       |-{node},644395
+  |       |       |-{node},644396
+  |       |       |-{node},644397
+  |       |       |-{node},644398
+  |       |       `-{node},644402
+  |       |-{node},644339
+  |       |-{node},644340
+  |       |-{node},644341
+  |       |-{node},644342
+  |       |-{node},644343
+  |       |-{node},644344
+  |       |-{node},644345
+--- /proc/loadavg ---
+2.03 2.21 1.93 3/2622 653124
+--- recent dmesg (oom/killed) ---
+=== end ===
+=== shutdown diagnostic @ SIGTERM ===
+--- date ---
+2026-05-17T16:59:55Z
+--- ps auxf (top 60 by cpu) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           2  0.0  0.0      0     0 ?        S    May07   0:02 [kthreadd]
+root         149  0.3  0.0      0     0 ?        S    May07  49:01  \_ [kcompactd0]
+root           1  0.0  0.0  24388 11880 ?        Ss   May07   1:38 /sbin/init splash
+stockwo+  658025  0.5  0.1 1137492 182780 ?      Rsl  19:31   0:09 /her/venv/bin/python -m hermes_cli.main gateway run --replace
+stockwo+  703861 50.0  0.0      0     0 ?        Zs   19:59   0:00  \_ [bash] <defunct>
+--- pstree of self ---
+python,658025,stockwolfy -m hermes_cli.main gateway run --replace
+  |-(bash,703861)
+  |-timeout,703864 5 bash -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 658025 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |   `-bash,703865 -c echo '=== shutdown diagnostic @ SIGTERM ==='; echo '--- date ---'; date -u +%Y-%m-%dT%H:%M:%SZ; echo '--- ps auxf (top 60 by cpu) ---'; ps auxf --sort=-pcpu 2>/dev/null | head -60; echo '--- pstree of self ---'; pstree -plau 658025 2>/dev/null | head -40 || true; echo '--- /proc/loadavg ---'; cat /proc/loadavg 2>/dev/null || true; echo '--- recent dmesg (oom/killed) ---'; dmesg -T 2>/dev/null | tail -20 || journalctl --user -n 20 --no-pager 2>/dev/null | tail -20 || true; echo '=== end ==='
+  |       |-head,703870 -40
+  |       `-pstree,703869 -plau 658025
+  |-{python},658028
+  |-{python},658056
+  |-{python},658100
+  |-{python},658103
+  |-{python},659414
+  |-{python},691102
+  |-{python},691103
+  |-{python},691131
+  |-{python},691524
+  `-{python},695068
+--- /proc/loadavg ---
+1.87 1.53 1.41 3/2566 703873
+--- recent dmesg (oom/killed) ---
+=== end ===

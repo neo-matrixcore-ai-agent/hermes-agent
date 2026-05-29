@@ -1,0 +1,573 @@
+
+=== SIGTERM received · 2026-05-20 08:54:02 ===
+main-thread stack at signal delivery:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+
+--- thread MainThread (id=279146949773088) ---
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+  File "/her/tui_gateway/entry.py", line 106, in _log_signal
+    f.write("".join(traceback.format_stack(sys._current_frames().get(tid))))
+
+--- thread Thread-4 (_drain_stdout) (id=279146901533056) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 216, in _drain_stdout
+    for line in self.proc.stdout or []:
+
+--- thread Thread-5 (_drain_stderr) (id=279146763907456) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 224, in _drain_stderr
+    for line in self.proc.stderr or []:
+
+--- thread Thread-6 (_notification_poller_loop) (id=279146755453312) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 3073, in _notification_poller_loop
+    evt = process_registry.completion_queue.get(timeout=0.5)
+  File "/usr/lib/python3.12/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/usr/lib/python3.12/threading.py", line 359, in wait
+    gotit = waiter.acquire(True, timeout)
+
+--- thread Thread-26 (_cleanup_thread_worker) (id=279146713772416) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tools/terminal_tool.py", line 1331, in _cleanup_thread_worker
+    time.sleep(1)
+
+=== gateway exit · 2026-05-23 20:38:04 · reason=stdin EOF (TUI closed the command pipe) ===
+
+=== SIGTERM received · 2026-05-23 22:27:00 ===
+main-thread stack at signal delivery:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+  File "/her/tui_gateway/entry.py", line 100, in _log_signal
+    traceback.print_stack(frame, file=f)
+  File "/usr/lib/python3.12/traceback.py", line 211, in print_stack
+    print_list(extract_stack(f, limit=limit), file=file)
+  File "/usr/lib/python3.12/traceback.py", line 232, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "/usr/lib/python3.12/traceback.py", line 395, in extract
+    return klass._extract_from_extended_frame_gen(
+  File "/usr/lib/python3.12/traceback.py", line 430, in _extract_from_extended_frame_gen
+    result.append(FrameSummary(
+  File "/her/tui_gateway/entry.py", line 106, in _log_signal
+    f.write("".join(traceback.format_stack(sys._current_frames().get(tid))))
+  File "/usr/lib/python3.12/traceback.py", line 218, in format_stack
+    return format_list(extract_stack(f, limit=limit))
+  File "/usr/lib/python3.12/traceback.py", line 232, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "/usr/lib/python3.12/traceback.py", line 395, in extract
+    return klass._extract_from_extended_frame_gen(
+  File "/usr/lib/python3.12/traceback.py", line 438, in _extract_from_extended_frame_gen
+    f.line
+  File "/usr/lib/python3.12/traceback.py", line 323, in line
+    self._line = linecache.getline(self.filename, self.lineno)
+  File "/usr/lib/python3.12/linecache.py", line 30, in getline
+    lines = getlines(filename, module_globals)
+  File "/usr/lib/python3.12/linecache.py", line 46, in getlines
+    return updatecache(filename, module_globals)
+  File "/usr/lib/python3.12/linecache.py", line 137, in updatecache
+    lines = fp.readlines()
+  File "<frozen codecs>", line 319, in decode
+
+--- thread MainThread (id=263136161183520) ---
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+  File "/her/tui_gateway/entry.py", line 100, in _log_signal
+    traceback.print_stack(frame, file=f)
+  File "/usr/lib/python3.12/traceback.py", line 211, in print_stack
+    print_list(extract_stack(f, limit=limit), file=file)
+  File "/usr/lib/python3.12/traceback.py", line 232, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "/usr/lib/python3.12/traceback.py", line 395, in extract
+    return klass._extract_from_extended_frame_gen(
+  File "/usr/lib/python3.12/traceback.py", line 430, in _extract_from_extended_frame_gen
+    result.append(FrameSummary(
+  File "/her/tui_gateway/entry.py", line 106, in _log_signal
+    f.write("".join(traceback.format_stack(sys._current_frames().get(tid))))
+  File "/usr/lib/python3.12/traceback.py", line 218, in format_stack
+    return format_list(extract_stack(f, limit=limit))
+  File "/usr/lib/python3.12/traceback.py", line 232, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "/usr/lib/python3.12/traceback.py", line 395, in extract
+    return klass._extract_from_extended_frame_gen(
+  File "/usr/lib/python3.12/traceback.py", line 438, in _extract_from_extended_frame_gen
+    f.line
+  File "/usr/lib/python3.12/traceback.py", line 323, in line
+    self._line = linecache.getline(self.filename, self.lineno)
+  File "/usr/lib/python3.12/linecache.py", line 30, in getline
+    lines = getlines(filename, module_globals)
+  File "/usr/lib/python3.12/linecache.py", line 46, in getlines
+    return updatecache(filename, module_globals)
+  File "/usr/lib/python3.12/linecache.py", line 137, in updatecache
+    lines = fp.readlines()
+  File "<frozen codecs>", line 319, in decode
+  File "/her/tui_gateway/entry.py", line 106, in _log_signal
+    f.write("".join(traceback.format_stack(sys._current_frames().get(tid))))
+
+--- thread Thread-5 (_drain_stdout) (id=263135965868416) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 216, in _drain_stdout
+    for line in self.proc.stdout or []:
+
+--- thread Thread-6 (_drain_stderr) (id=263135957414272) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 224, in _drain_stderr
+    for line in self.proc.stderr or []:
+
+--- thread Thread-7 (_notification_poller_loop) (id=263135948960128) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 3073, in _notification_poller_loop
+    evt = process_registry.completion_queue.get(timeout=0.5)
+  File "/usr/lib/python3.12/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/usr/lib/python3.12/threading.py", line 359, in wait
+    gotit = waiter.acquire(True, timeout)
+
+--- thread Thread-10 (_cleanup_thread_worker) (id=263135993823616) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tools/terminal_tool.py", line 1331, in _cleanup_thread_worker
+    time.sleep(1)
+
+--- thread Thread-123 (run) (id=263135588643200) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 3271, in run
+    result = agent.run_conversation(
+  File "/her/run_agent.py", line 3878, in run_conversation
+    return run_conversation(self, user_message, system_message, conversation_history, task_id, stream_callback, persist_user_message)
+  File "/her/agent/conversation_loop.py", line 1074, in run_conversation
+    response = agent._interruptible_streaming_api_call(
+  File "/her/run_agent.py", line 3074, in _interruptible_streaming_api_call
+    return interruptible_streaming_api_call(self, api_kwargs, on_first_delta=on_first_delta)
+  File "/her/agent/chat_completion_helpers.py", line 1932, in interruptible_streaming_api_call
+    t.join(timeout=0.3)
+  File "/usr/lib/python3.12/threading.py", line 1151, in join
+    self._wait_for_tstate_lock(timeout=max(timeout, 0))
+  File "/usr/lib/python3.12/threading.py", line 1167, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+
+--- thread hermes-lsp-loop (id=263135580189056) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/agent/lsp/manager.py", line 98, in _run_forever
+    loop.run_forever()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 641, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1949, in _run_once
+    event_list = self._selector.select(timeout)
+  File "/usr/lib/python3.12/selectors.py", line 468, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
+
+--- thread Thread-207 (_call) (id=263135562232192) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/agent/chat_completion_helpers.py", line 1662, in _call
+    result["response"] = _call_chat_completions()
+  File "/her/agent/chat_completion_helpers.py", line 1357, in _call_chat_completions
+    for chunk in stream:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 49, in __iter__
+    for item in self._iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 62, in __stream__
+    for sse in iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 53, in _iter_events
+    yield from self._decoder.iter_bytes(self.response.iter_bytes())
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 297, in iter_bytes
+    for chunk in self._iter_chunks(iterator):
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 308, in _iter_chunks
+    for chunk in iterator:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+
+=== SIGHUP received · 2026-05-23 22:27:00 ===
+main-thread stack at signal delivery:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+  File "/her/tui_gateway/entry.py", line 100, in _log_signal
+    traceback.print_stack(frame, file=f)
+  File "/usr/lib/python3.12/traceback.py", line 211, in print_stack
+    print_list(extract_stack(f, limit=limit), file=file)
+  File "/usr/lib/python3.12/traceback.py", line 232, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "/usr/lib/python3.12/traceback.py", line 395, in extract
+    return klass._extract_from_extended_frame_gen(
+  File "/usr/lib/python3.12/traceback.py", line 430, in _extract_from_extended_frame_gen
+    result.append(FrameSummary(
+
+--- thread MainThread (id=263136161183520) ---
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+  File "/her/tui_gateway/entry.py", line 100, in _log_signal
+    traceback.print_stack(frame, file=f)
+  File "/usr/lib/python3.12/traceback.py", line 211, in print_stack
+    print_list(extract_stack(f, limit=limit), file=file)
+  File "/usr/lib/python3.12/traceback.py", line 232, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "/usr/lib/python3.12/traceback.py", line 395, in extract
+    return klass._extract_from_extended_frame_gen(
+  File "/usr/lib/python3.12/traceback.py", line 430, in _extract_from_extended_frame_gen
+    result.append(FrameSummary(
+  File "/her/tui_gateway/entry.py", line 106, in _log_signal
+    f.write("".join(traceback.format_stack(sys._current_frames().get(tid))))
+
+--- thread Thread-5 (_drain_stdout) (id=263135965868416) ---
+
+=== SIGHUP received · 2026-05-23 22:27:00 ===
+main-thread stack at signal delivery:
+
+=== SIGTERM received · 2026-05-24 01:50:31 ===
+main-thread stack at signal delivery:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+
+--- thread MainThread (id=276721991898912) ---
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/her/tui_gateway/entry.py", line 251, in <module>
+    main()
+  File "/her/tui_gateway/entry.py", line 227, in main
+    for raw in sys.stdin:
+  File "/her/tui_gateway/entry.py", line 106, in _log_signal
+    f.write("".join(traceback.format_stack(sys._current_frames().get(tid))))
+
+--- thread Thread-4 (_drain_stdout) (id=276721942413696) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 216, in _drain_stdout
+    for line in self.proc.stdout or []:
+
+--- thread Thread-5 (_drain_stderr) (id=276721805750656) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 224, in _drain_stderr
+    for line in self.proc.stderr or []:
+
+--- thread Thread-6 (_notification_poller_loop) (id=276721722978688) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 3073, in _notification_poller_loop
+    evt = process_registry.completion_queue.get(timeout=0.5)
+  File "/usr/lib/python3.12/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/usr/lib/python3.12/threading.py", line 359, in wait
+    gotit = waiter.acquire(True, timeout)
+
+--- thread Thread-10 (_cleanup_thread_worker) (id=276721843634560) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tools/terminal_tool.py", line 1331, in _cleanup_thread_worker
+    time.sleep(1)
+
+--- thread tui-rpc_0 (id=276721696895360) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 89, in _worker
+    work_item = work_queue.get(block=True)
+
+--- thread proc-reader-proc_7355e9017f29 (id=276721712427392) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tools/process_registry.py", line 697, in _reader_loop
+    chunk = session.process.stdout.read(4096)
+
+--- thread Thread-113 (run) (id=276721670287744) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/tui_gateway/server.py", line 3692, in run
+    ).run_conversation(
+  File "/her/run_agent.py", line 3878, in run_conversation
+    return run_conversation(self, user_message, system_message, conversation_history, task_id, stream_callback, persist_user_message)
+  File "/her/agent/conversation_loop.py", line 1074, in run_conversation
+    response = agent._interruptible_streaming_api_call(
+  File "/her/run_agent.py", line 3074, in _interruptible_streaming_api_call
+    return interruptible_streaming_api_call(self, api_kwargs, on_first_delta=on_first_delta)
+  File "/her/agent/chat_completion_helpers.py", line 1932, in interruptible_streaming_api_call
+    t.join(timeout=0.3)
+  File "/usr/lib/python3.12/threading.py", line 1151, in join
+    self._wait_for_tstate_lock(timeout=max(timeout, 0))
+  File "/usr/lib/python3.12/threading.py", line 1167, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+
+--- thread Thread-140 (_call) (id=276721236308352) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/agent/chat_completion_helpers.py", line 1662, in _call
+    result["response"] = _call_chat_completions()
+  File "/her/agent/chat_completion_helpers.py", line 1357, in _call_chat_completions
+    for chunk in stream:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 49, in __iter__
+    for item in self._iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 62, in __stream__
+    for sse in iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 53, in _iter_events
+    yield from self._decoder.iter_bytes(self.response.iter_bytes())
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 297, in iter_bytes
+    for chunk in self._iter_chunks(iterator):
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 308, in _iter_chunks
+    for chunk in iterator:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+
+--- thread Thread-155 (_call) (id=276721253216640) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/agent/chat_completion_helpers.py", line 1662, in _call
+    result["response"] = _call_chat_completions()
+  File "/her/agent/chat_completion_helpers.py", line 1357, in _call_chat_completions
+    for chunk in stream:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 49, in __iter__
+    for item in self._iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 62, in __stream__
+    for sse in iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 53, in _iter_events
+    yield from self._decoder.iter_bytes(self.response.iter_bytes())
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 297, in iter_bytes
+    for chunk in self._iter_chunks(iterator):
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 308, in _iter_chunks
+    for chunk in iterator:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+
+--- thread Thread-158 (_call) (id=276721210945920) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/agent/chat_completion_helpers.py", line 1662, in _call
+    result["response"] = _call_chat_completions()
+  File "/her/agent/chat_completion_helpers.py", line 1357, in _call_chat_completions
+    for chunk in stream:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 49, in __iter__
+    for item in self._iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 62, in __stream__
+    for sse in iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 53, in _iter_events
+    yield from self._decoder.iter_bytes(self.response.iter_bytes())
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 297, in iter_bytes
+    for chunk in self._iter_chunks(iterator):
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 308, in _iter_chunks
+    for chunk in iterator:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+
+--- thread Thread-161 (_call) (id=276721202491776) ---
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/her/agent/chat_completion_helpers.py", line 1662, in _call
+    result["response"] = _call_chat_completions()
+  File "/her/agent/chat_completion_helpers.py", line 1357, in _call_chat_completions
+    for chunk in stream:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 49, in __iter__
+    for item in self._iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 62, in __stream__
+    for sse in iterator:
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 53, in _iter_events
+    yield from self._decoder.iter_bytes(self.response.iter_bytes())
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 297, in iter_bytes
+    for chunk in self._iter_chunks(iterator):
+  File "/her/venv/lib/python3.12/site-packages/openai/_streaming.py", line 308, in _iter_chunks
+    for chunk in iterator:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+  File "/her/venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 127, in __iter__
+    for part in self._httpcore_stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 403, in __iter__
+    for part in self._stream:
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 334, in __iter__
+    for chunk in self._connection._receive_response_body(**kwargs):
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 203, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/her/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)

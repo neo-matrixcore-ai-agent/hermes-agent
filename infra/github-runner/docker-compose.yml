@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  runner:
+    image: myoung34/github-runner:latest
+    environment:
+      - REPO_URL=https://github.com/neo-matrixcore-ai-agent/matrix-test-repo
+      - RUNNER_NAME=${HOSTNAME}
+      - ACCESS_TOKEN=${RUNNER_TOKEN}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped

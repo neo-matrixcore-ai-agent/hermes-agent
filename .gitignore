@@ -1,0 +1,16 @@
+.aider*
+.env
+*.db
+*.db-shm
+*.db-wal
+*.lock
+*.pid
+node/
+lsp/
+skills/
+sessions/workspace/
+state-snapshots/
+auth.json
+sessions/
+state-snapshots/
+auth.json

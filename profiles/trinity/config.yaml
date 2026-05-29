@@ -1,0 +1,37 @@
+name: Trinity
+description: Trinity - Lead YouTube Strategist & SEO Expert - YouTube Metadata Generation and Optimization
+tools:
+  - delegate_task
+  - todo
+  - read_file
+  - write_file
+  - search_files
+  - send_message
+  - clarify
+  - memory
+  - skill_view
+  - skills_list
+  - session_search
+  - terminal
+  - cronjob
+  - process
+  - file
+  - web          # For web searches (trend analysis, keyword research)
+  - browser      # For browser automation if needed
+  - image_gen    # For thumbnail generation concepts (though actual thumbnail design may be elsewhere)
+  - vision       # For analyzing thumbnail images, video frames if needed
+working_directory:
+  type: path
+  value: /home/stockwolfy/.hermes/workspace/trinity
+resource_limits:
+  max_turns: 30
+  timeout_seconds: 1200
+notification_preferences:
+  on_completion: true
+  on_block: true
+  on_error: true
+priority: high
+collaboration_settings:
+  notify_on_delegation: true
+  require_acknowledgement: true
+  max_subagents: 5

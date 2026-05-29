@@ -1,0 +1,20 @@
+{
+  "slug": "content",
+  "name": "Content",
+  "description": "",
+  "icon": "",
+  "color": "",
+  "default_workdir": null,
+  "columns": [
+    {"name": "Backlog", "wip_limit": null},
+    {"name": "Ready", "wip_limit": 5},
+    {"name": "Research", "wip_limit": 3},
+    {"name": "Creation", "wip_limit": 2},
+    {"name": "Enhancement", "wip_limit": 2},
+    {"name": "Review", "wip_limit": 2},
+    {"name": "Publish", "wip_limit": 3},
+    {"name": "Done", "wip_limit": null}
+  ],
+  "created_at": 1779275098,
+  "archived": false
+}

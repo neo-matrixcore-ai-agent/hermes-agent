@@ -1,0 +1,88 @@
+services:
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: prometheus
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/usr/share/console_libraries'
+      - '--web.console.templates=/usr/share/consoles'
+    ports:
+      - "9090:9090"
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    depends_on:
+      - prometheus
+    ports:
+      - "3004:3000"
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - grafana-data:/var/lib/grafana
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+    restart: unless-stopped
+
+  langfuse:
+    image: langfuse/langfuse:latest
+    ports:
+      - "3002:3000"
+    depends_on:
+      - langfuse-postgres
+      - langfuse-redis
+      - clickhouse
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@langfuse-postgres:5432/langfuse
+      - CLICKHOUSE_URL=clickhouse://clickhouse:8123
+      - CLICKHOUSE_MIGRATION_URL=clickhouse://clickhouse:8123
+      - CLICKHOUSE_DATABASE=langfuse
+      - CLICKHOUSE_USER=default
+      - CLICKHOUSE_PASSWORD=clickhouse
+      - NEXTAUTH_URL=http://localhost:3002
+      - NEXT_PUBLIC_NEXTAUTH_URL=http://localhost:3002
+      - NEXT_PUBLIC_SERVER_URL=http://localhost:3002
+      - SALT=saltsalt
+      - NEXTAUTH_SECRET=secret
+      - NEXT_PUBLIC_SALT=saltsalt
+    restart: unless-stopped
+
+  langfuse-postgres:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=langfuse
+    volumes:
+      - langfuse-postgres-data:/var/lib/postgresql/data
+
+  langfuse-redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - langfuse-redis-data:/data
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:latest
+    ports:
+      - "8124:8123"
+    volumes:
+      - clickhouse_data:/var/lib/clickhouse
+    environment:
+      - CLICKHOUSE_DB=langfuse
+      - CLICKHOUSE_USER=default
+      - CLICKHOUSE_PASSWORD=clickhouse
+    restart: unless-stopped
+
+volumes:
+  prometheus-data:
+  grafana-data:
+  langfuse-postgres-data:
+  langfuse-redis-data:
+  clickhouse_data:

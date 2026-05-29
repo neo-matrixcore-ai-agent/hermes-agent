@@ -1,0 +1,36 @@
+# Oracle Configuration
+name: oracle
+description: Oracle agent for newsletter creation and content distribution
+
+# Tool configuration - customize per agent
+tools:
+  - read_file
+  - write_file
+  - search_files
+  - send_message
+  - clarify
+  - memory
+  - skill_view
+  - skills_list
+  - session_search
+  - # Additional tools for content processing
+  - # (Content processing capabilities handled through LLM reasoning)
+
+# Model configuration
+model:
+  # Will use system default from config.yaml
+
+# Resource limits
+limits:
+  max_turns: 30
+  timeout_seconds: 1200
+
+# Working directory preferences
+working_directory:
+  type: path
+  value: /home/stockwolfy/.hermes/workspace/oracle
+
+# Notification preferences
+notifications:
+  on_completion: true
+  on_block: true

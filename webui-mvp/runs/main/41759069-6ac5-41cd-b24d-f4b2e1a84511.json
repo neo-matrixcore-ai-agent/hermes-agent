@@ -1,0 +1,14 @@
+{
+  "runId": "41759069-6ac5-41cd-b24d-f4b2e1a84511",
+  "sessionKey": "main",
+  "friendlyId": "main",
+  "status": "error",
+  "createdAt": 1779572497172,
+  "updatedAt": 1779572497179,
+  "lastEventAt": 1779572497179,
+  "assistantText": "",
+  "thinkingText": "",
+  "toolCalls": [],
+  "lifecycleEvents": [],
+  "errorMessage": "OpenAI-compatible chat: 401 {\"error\": {\"message\": \"Invalid API key\", \"type\": \"invalid_request_error\", \"code\": \"invalid_api_key\"}}"
+}

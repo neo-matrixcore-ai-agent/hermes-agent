@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-05-29T18:42:29.855548",
+  "platforms": {
+    "discord": [
+      {
+        "id": "1503092826731188246",
+        "name": "coo",
+        "guild": "Matrix Hermes",
+        "type": "channel"
+      },
+      {
+        "id": "1503106305173487716:1503106305173487716",
+        "name": "Matrix Hermes / #coo / are you operational? / topic 1503106305173487716",
+        "type": "thread",
+        "thread_id": "1503106305173487716"
+      },
+      {
+        "id": "1503124999286948021:1503124999286948021",
+        "name": "Matrix Hermes / #coo / are you operational? / topic 1503124999286948021",
+        "type": "thread",
+        "thread_id": "1503124999286948021"
+      }
+    ],
+    "telegram": [],
+    "whatsapp": [],
+    "slack": [],
+    "signal": [],
+    "mattermost": [],
+    "matrix": [
+      {
+        "id": "!teCPMGgGvMIdGHngMa:chat.stockwolfy.com",
+        "name": "Stock Wolfy",
+        "type": "dm",
+        "thread_id": null
+      },
+      {
+        "id": "!FRuCCPudxqxkldCKqg:chat.stockwolfy.com:$bRuEvOsNOFaWl9h09YtIgWWftzWzHsNQqoIAiwilwtk",
+        "name": "Stock Wolfy / topic $bRuEvOsNOFaWl9h09YtIgWWftzWzHsNQqoIAiwilwtk",
+        "type": "group",
+        "thread_id": "$bRuEvOsNOFaWl9h09YtIgWWftzWzHsNQqoIAiwilwtk"
+      }
+    ],
+    "homeassistant": [],
+    "email": [],
+    "sms": [],
+    "dingtalk": [],
+    "msgraph_webhook": [],
+    "feishu": [],
+    "wecom": [],
+    "wecom_callback": [],
+    "weixin": [],
+    "bluebubbles": [],
+    "qqbot": [],
+    "yuanbao": [],
+    "google_chat": [],
+    "irc": [],
+    "line": [],
+    "simplex": [],
+    "teams": []
+  }
+}

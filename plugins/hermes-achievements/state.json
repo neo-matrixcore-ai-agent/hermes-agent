@@ -1,0 +1,99 @@
+{
+  "unlocks": {
+    "autonomous_avalanche": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779255906
+    },
+    "claude_confidant": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779125656
+    },
+    "codex_conjurer": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779255906
+    },
+    "config_surgeon": {
+      "evidence": null,
+      "first_tier": "Silver",
+      "unlocked_at": 1779051362
+    },
+    "let_him_cook": {
+      "evidence": {
+        "session_id": "20260515_191221_c547f8",
+        "title": "Loaded Configuration Files Per Session #5",
+        "value": 236
+      },
+      "first_tier": "Copper",
+      "unlocked_at": 1779051362
+    },
+    "model_sommelier": {
+      "evidence": null,
+      "first_tier": "Silver",
+      "unlocked_at": 1779051362
+    },
+    "one_more_small_change": {
+      "evidence": {
+        "session_id": "20260519_111813_c4c35a",
+        "title": "Loaded Configuration Files Per Session #9",
+        "value": 150
+      },
+      "first_tier": "Copper",
+      "unlocked_at": 1779255906
+    },
+    "provider_polyglot": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779051362
+    },
+    "rebase_acrobat": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779125656
+    },
+    "screenshot_hunter": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779051362
+    },
+    "supposed_to_be_quick": {
+      "evidence": {
+        "session_id": "20260515_191221_c547f8",
+        "title": "Loaded Configuration Files Per Session #5",
+        "value": 526
+      },
+      "first_tier": "Copper",
+      "unlocked_at": 1779051362
+    },
+    "test_suite_tamer": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779051362
+    },
+    "toolchain_maxxer": {
+      "evidence": {
+        "session_id": "20260519_205954_f7ad23",
+        "title": "Loaded Configuration Files Per Session #10",
+        "value": 19
+      },
+      "first_tier": "Copper",
+      "unlocked_at": 1779529716
+    },
+    "toolset_cartographer": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1779255906
+    },
+    "vibe_architect": {
+      "evidence": {
+        "session_id": "20260519_205954_f7ad23",
+        "title": "Loaded Configuration Files Per Session #10",
+        "value": 383
+      },
+      "first_tier": "Copper",
+      "unlocked_at": 1779529716
+    }
+  }
+}

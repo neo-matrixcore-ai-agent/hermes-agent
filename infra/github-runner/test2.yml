@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  runner:
+    image: myoung34/github-runner:latest
+    environment:
+      - RUNNER_REPOSITORY_URL=https://github.com/neo-micro/whatever
+      - RUNNER_TOKEN=${RUNNER_TOKEN}
+      - RUNNER_NAME=${HOSTNAME}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped

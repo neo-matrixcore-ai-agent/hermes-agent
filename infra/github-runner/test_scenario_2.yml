@@ -1,0 +1,2 @@
+      - RUNNER_REPOSITORY_URL=https://github.com/neo-matrixcore-ai-agent/matrix-test-repo
+      - RUNNER_TOKEN=***      - RUNNER_NAME=${HOSTNAME}

@@ -1,0 +1,44 @@
+{"ts": "2026-05-10T18:47:10.649626+00:00", "tag": "gateway.start", "pid": 3779952, "python": "3.12.3", "platform": "linux", "replace": false, "argv": ["/her/venv/bin/hermes", "gateway"], "stdin_is_tty": true, "absorb_windows_console_controls": false}
+{"ts": "2026-05-10T18:55:21.737829+00:00", "tag": "asyncio.run.returned", "pid": 3779952, "python": "3.12.3", "platform": "linux", "success": true}
+{"ts": "2026-05-10T18:55:21.737992+00:00", "tag": "gateway.exit_clean", "pid": 3779952, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-10T18:55:21.738957+00:00", "tag": "atexit.hook", "pid": 3779952, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-10T19:00:41.424757+00:00", "tag": "gateway.start", "pid": 3787883, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-10T19:21:48.574511+00:00", "tag": "asyncio.run.returned", "pid": 3787883, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-10T19:21:48.574598+00:00", "tag": "gateway.exit_nonzero", "pid": 3787883, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-10T19:21:48.625265+00:00", "tag": "atexit.hook", "pid": 3787883, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-10T19:21:49.355504+00:00", "tag": "gateway.start", "pid": 3799736, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-10T20:01:53.375796+00:00", "tag": "asyncio.run.returned", "pid": 3799736, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-10T20:01:53.375985+00:00", "tag": "gateway.exit_nonzero", "pid": 3799736, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-10T20:01:53.376965+00:00", "tag": "atexit.hook", "pid": 3799736, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-10T20:01:53.972318+00:00", "tag": "gateway.start", "pid": 3849220, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-17T13:34:09.559978+00:00", "tag": "gateway.start", "pid": 426676, "python": "3.12.3", "platform": "linux", "replace": false, "argv": ["/her/venv/bin/hermes", "gateway", "run"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-17T13:34:09.571565+00:00", "tag": "asyncio.run.returned", "pid": 426676, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-17T13:34:09.571637+00:00", "tag": "gateway.exit_nonzero", "pid": 426676, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-17T13:34:09.571711+00:00", "tag": "atexit.hook", "pid": 426676, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-17T16:04:42.196798+00:00", "tag": "gateway.start", "pid": 628747, "python": "3.12.3", "platform": "linux", "replace": false, "argv": ["./hermes", "gateway", "run"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-17T16:04:42.204031+00:00", "tag": "asyncio.run.returned", "pid": 628747, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-17T16:04:42.204100+00:00", "tag": "gateway.exit_nonzero", "pid": 628747, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-17T16:04:42.204184+00:00", "tag": "atexit.hook", "pid": 628747, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-17T16:06:22.202644+00:00", "tag": "asyncio.run.returned", "pid": 3849220, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-17T16:06:22.202809+00:00", "tag": "gateway.exit_nonzero", "pid": 3849220, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-17T16:06:22.792068+00:00", "tag": "atexit.hook", "pid": 3849220, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-17T16:07:24.251011+00:00", "tag": "gateway.start", "pid": 632044, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-17T16:22:40.533166+00:00", "tag": "gateway.start", "pid": 647684, "python": "3.12.3", "platform": "linux", "replace": false, "argv": ["/her/venv/bin/hermes", "gateway", "run"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-17T16:22:40.538669+00:00", "tag": "asyncio.run.returned", "pid": 647684, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-17T16:22:40.538727+00:00", "tag": "gateway.exit_nonzero", "pid": 647684, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-17T16:22:40.538800+00:00", "tag": "atexit.hook", "pid": 647684, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-17T16:30:13.826485+00:00", "tag": "asyncio.run.returned", "pid": 632044, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-17T16:30:13.826677+00:00", "tag": "gateway.exit_nonzero", "pid": 632044, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-17T16:30:14.521399+00:00", "tag": "atexit.hook", "pid": 632044, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-17T16:31:38.020134+00:00", "tag": "gateway.start", "pid": 658025, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-17T17:02:56.453129+00:00", "tag": "asyncio.run.returned", "pid": 658025, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-17T17:02:56.453298+00:00", "tag": "gateway.exit_nonzero", "pid": 658025, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-17T17:02:56.958970+00:00", "tag": "atexit.hook", "pid": 658025, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-17T17:04:52.030086+00:00", "tag": "gateway.start", "pid": 709177, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-19T18:54:37.644360+00:00", "tag": "asyncio.run.SystemExit", "pid": 709177, "python": "3.12.3", "platform": "linux", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/her/hermes_cli/gateway.py\", line 3233, in run_gateway\n  File \"/usr/lib/python3.12/asyncio/runners.py\", line 194, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/asyncio/base_events.py\", line 674, in run_until_complete\n    self.run_forever()\n  File \"/usr/lib/python3.12/asyncio/base_events.py\", line 641, in run_forever\n    self._run_once()\n  File \"/usr/lib/python3.12/asyncio/base_events.py\", line 1987, in _run_once\n    handle._run()\n  File \"/usr/lib/python3.12/asyncio/events.py\", line 88, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/her/gateway/run.py\", line 15993, in start_gateway\n    return\nSystemExit: 75\n"}
+{"ts": "2026-05-19T18:54:37.654287+00:00", "tag": "atexit.hook", "pid": 709177, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-05-19T18:57:16.888771+00:00", "tag": "gateway.start", "pid": 315103, "python": "3.12.3", "platform": "linux", "replace": true, "argv": ["/her/hermes_cli/main.py", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-23T12:30:14.499642+00:00", "tag": "gateway.start", "pid": 2605252, "python": "3.12.3", "platform": "linux", "replace": false, "argv": ["./hermes", "gateway", "run"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-05-23T12:30:14.564637+00:00", "tag": "asyncio.run.returned", "pid": 2605252, "python": "3.12.3", "platform": "linux", "success": false}
+{"ts": "2026-05-23T12:30:14.564800+00:00", "tag": "gateway.exit_nonzero", "pid": 2605252, "python": "3.12.3", "platform": "linux"}
+{"ts": "2026-05-23T12:30:14.564965+00:00", "tag": "atexit.hook", "pid": 2605252, "python": "3.12.3", "platform": "linux", "sys_exc": "(None, None, None)"}

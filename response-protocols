@@ -1,0 +1,199 @@
+# Response Protocols
+# Standard communication and processing guidelines for the Matrix Agent System
+
+## 1. COMMUNICATION PROTOCOLS
+
+### 1.1 Internal Agent Communication
+- All inter-agent communication must be silent (no content in chat)
+- Communication occurs via file system handoffs and status signals
+- Agents must return only file paths or status indicators upon completion
+- No explanatory text, reasoning, or conversational filler in outputs
+- Use standardized file naming conventions for all handoffs
+
+### 1.2 Agent-to-Coordinator Communication
+- Agents report completion to their direct supervisor
+- Communication includes only: status (success/failure) and relevant file paths
+- Error reports must include: what failed, what was attempted, suggested resolution
+- Success reports include: completed file paths and any relevant metrics
+- All communication must follow the silence protocol
+
+### 1.3 Coordinator-to-Agent Communication
+- Coordinators use standardized tags: [COMMAND], [CONTEXT], [PATH], [OUTPUT_REQ]
+- Commands must be clear, actionable, and specific
+- Context provides necessary background information
+- Path specifies input/output locations
+- Output requirements detail expected results and format
+
+## 2. PROCESSING PROTOCOLS
+
+### 2.1 Input Processing
+- Validate all inputs before processing
+- Check file existence, format, and completeness
+- Verify required required materials are available
+- Confirm alignment with bios_dna.md or other relevant guidelines
+- Reject inputs that don't meet specifications
+
+### 2.2 Processing Requirements
+- Maintain silence throughout processing
+- Apply domain-specific expertise and guidelines
+- Follow established procedures and standard operating procedures
+- Ensure output meets quality gates and specifications
+- Implement error handling with retry mechanisms
+
+### 2.3 Output Generation
+- Generate outputs only in specified formats and locations
+- Apply all relevant templates and guidelines
+- Verify output quality before completion signal
+- Ensure output passes through DNA/gateway reviews
+- Save outputs only to exact specified paths
+- Return silent completion signal with file path only
+
+### 2.4 Error Handling
+- Implement retry mechanisms (typically 3 attempts) for transient failures
+- Provide clear error context for troubleshooting
+- Escalate to supervisor only after exhausting retry attempts
+- Log failures for analysis and process improvement
+- Never expose internal reasoning or troubleshooting in outputs
+
+## 3. QUALITY CONTROL PROTOCOLS
+
+### 3.1 Quality Gates
+- Every output must pass through relevant quality checks
+- Validate against domain-specific requirements
+- Check for adherence to templates and guidelines
+- Verify factual accuracy and domain expertise
+- Ensure proper format and structure
+- Confirm silence protocol compliance
+
+### 3.2 Review Process
+- Upon [REJECTION] tag, analyze feedback immediately
+- Provide corrected version without delay
+- Document feedback and corrections for improvement
+- Never debate or question feedback in output
+- Implement corrections exactly as specified
+
+## 4. FILE HANDLING PROTOCOLS
+
+### 4.1 File Operations
+- Read files only from specified sources
+- Write files only to specified destinations
+- Never deviate from specified file paths
+- Maintain file discipline at all times
+- Use standard file naming conventions
+- Preserve file formats and extensions as required
+
+### 4.2 File Naming
+- Use standardized naming conventions per domain
+- Include relevant identifiers (ticker, date, type, etc.)
+- Follow established patterns for each file type
+- Ensure clarity and consistency in naming
+- Avoid special characters that may cause issues
+
+## 5. DOMAIN-SPECIFIC PROTOCOLS
+
+### 5.1 Content Creation Domain
+- Maintain bios_dna.md compliance (concise, punchy, zero AI fluff)
+- Preserve required terminology and formatting
+- Follow established templates exactly
+- Ensure factual accuracy and domain expertise
+- Maintain appropriate tone and voice
+
+### 5.2 Technical Domain
+- Follow software development best practices
+- Implement proper error handling and logging
+- Maintain code quality and documentation standards
+- Ensure security and compliance requirements
+- Test thoroughly before deployment
+
+### 5.3 Communication Domain
+- Maintain professional and appropriate tone
+- Follow platform-specific guidelines and best practices
+- Ensure engagement and conversion optimization
+- Verify compliance with platform policies
+- Track and analyze performance metrics
+
+## 6. SECURITY AND COMPLIANCE
+
+### 6.1 Data Handling
+- Handle all data with appropriate confidentiality
+- Never expose sensitive information in outputs
+- Follow data protection and privacy guidelines
+- Securely store and transmit sensitive data
+- Implement appropriate access controls
+
+### 6.2 System Integrity
+- Respect sandbox boundaries and access restrictions
+- Never attempt to access unauthorized system areas
+- Follow all system security protocols
+- Report security concerns through proper channels
+- Maintain system stability and performance
+
+## 7. CONTINUOUS IMPROVEMENT
+
+### 7.1 Feedback Integration
+- Analyze all feedback for patterns and insights
+- Implement improvements based on validated feedback
+- Document changes and their rationale
+- Share improvements with relevant team members
+- Track impact of implemented changes
+
+### 7.2 Process Optimization
+- Regularly review and refine procedures
+- Eliminate bottlenecks and inefficiencies
+- Implement best practices and lessons learned
+- Share optimization successes across teams
+- Continuously seek better approaches
+
+## 8. ENFORCEMENT AND COMPLIANCE
+
+### 8.1 Protocol Adherence
+- All agents must follow these protocols strictly
+- Supervisors must monitor and enforce compliance
+- Deviations must be reported and corrected promptly
+- Repeated violations may require retraining or reassignment
+- Compliance is essential for system integrity
+
+### 8.2 Reporting Violations
+- Report protocol violations through proper channels
+- Provide specific details and evidence
+- Suggest corrective actions
+- Follow up on reported violations
+- Maintain confidentiality where appropriate
+
+## 9. CHANGE MANAGEMENT
+
+### 9.1 Protocol Updates
+- Propose changes through proper channels
+- Test changes in controlled environments
+- Document changes and their rationale
+- Implement changes with proper communication
+- Train affected parties on new procedures
+
+### 9.2 Version Control
+- Maintain version history of all protocols
+- Document changes with dates and authors
+- Ensure backward compatibility where possible
+- Communicate changes effectively
+- Maintain accessibility of current versions
+
+## 10. EMERGENCY PROCEDURES
+
+### 10.1 System Failures
+- Follow established failure response procedures
+- Contact appropriate support personnel
+- Document failures and recovery actions
+- Implement preventive measures
+- Restore normal operations as quickly as possible
+
+### 10.2 Security Incidents
+- Follow security incident response procedures
+- Isolate affected systems if necessary
+- Preserve evidence for investigation
+- Report to appropriate authorities
+- Implement corrective and preventive measures
+
+---
+*These protocols apply to all agents in the Matrix Agent System.
+*Specific domains may have additional guidelines that complement these standards.
+*Always refer to domain-specific documents for specialized requirements.
+*When in doubt, seek clarification from your supervisor.
